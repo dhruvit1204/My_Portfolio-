@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 240 10% 10%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 10% 15%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 15%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 188 94% 44%;
+    --primary-foreground: 240 10% 10%;
+
+    --secondary: 271 91% 65%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 10% 20%;
+    --muted-foreground: 240 5% 64%;
+
+    --accent: 188 94% 44%;
+    --accent-foreground: 240 10% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 10% 20%;
+    --input: 240 10% 20%;
+    --ring: 188 94% 44%;
+
+    --radius: 0.75rem;
+
+    /* Custom portfolio colors */
+    --gradient-primary: linear-gradient(135deg, hsl(188, 94%, 44%), hsl(271, 91%, 65%));
+    --gradient-bg: linear-gradient(180deg, hsl(240, 10%, 10%), hsl(240, 10%, 8%));
+    --glass-bg: hsla(240, 10%, 15%, 0.7);
+    --glow-cyan: 188 94% 44%;
+    --glow-purple: 271 91% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    background: linear-gradient(180deg, hsl(240, 10%, 10%), hsl(240, 10%, 8%));
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    background: hsla(240, 10%, 15%, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid hsla(240, 10%, 25%, 0.5);
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, hsl(188, 94%, 44%), hsl(271, 91%, 65%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glow-cyan {
+    box-shadow: 0 0 20px hsla(188, 94%, 44%, 0.3);
+  }
+
+  .glow-purple {
+    box-shadow: 0 0 20px hsla(271, 91%, 65%, 0.3);
+  }
+}
