@@ -9,7 +9,7 @@ const projects = [
     title: "AWT",
     description: "As Full Stack Developer Built a multi-tenant Phishing Awareness Training (AWT) platform using React, Tailwind CSS, .NET (C#), SQL, and Google Apps Script, featuring role-based Super Admin & Company Admin control, real-time email open/click tracking, automated phishing-to-training redirection, custom awareness content management, and complete cross-company analytics visibility.",
     tags: ["React", "Tailwind CSS", ".NET(c#)", "SQL", "AppScript"],
-    image: "/images/AWT.png",
+    image: "/images/project_awt.png",
     github: "https://github.com/CSUsoc/AWT-Product",
     live: "https://awtportal.cybersecurityumbrella.com/"
   },
